@@ -1,0 +1,5 @@
+torch
+torchvision
+groq
+gradio
+pillow
